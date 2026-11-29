@@ -63,7 +63,7 @@ App Store Connect → App Privacy → **Yes, we collect data**:
 
 No third-party advertising, no analytics SDK, no data broker sharing. Privacy Policy URL:
 `https://collins-lawncare-tracker.vercel.app/privacy.html` (live after this PR merges; update `BRAND.privacyPolicyUrl`
-if you move domains). Fill in `BRAND.supportEmail` / a Support URL before submitting.
+if you move domains). Support email is set to colecollins763@gmail.com (`BRAND.supportEmail`); use it as the App Store Support contact, and swap in a dedicated address later if you create one.
 
 ## Metadata draft
 

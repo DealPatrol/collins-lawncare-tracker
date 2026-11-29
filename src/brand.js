@@ -34,7 +34,7 @@ export const BRAND = Object.freeze({
   /** Apple's standard EULA; replace if you publish your own terms. */
   termsUrl: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   /** Support contact shown in the privacy policy and App Store Connect. Fill in before submitting. */
-  supportEmail: "",
+  supportEmail: "colecollins763@gmail.com",
 
   // ── TurfRoute Pro (StoreKit 2, native iOS only) ──
   pro: Object.freeze({
